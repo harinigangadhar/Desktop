@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Harini | Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header>
+    <h1>Harini</h1>
+    <p>AI Enthusiast | Web Developer | Problem Solver</p>
+  </header>
+
+  <nav>
+    <a onclick="showSection('about')">About</a>
+    <a onclick="showSection('education')">Education</a>
+    <a onclick="showSection('projects')">Projects</a>
+    <a onclick="showSection('skills')">Skills</a>
+    <a onclick="showSection('contact')">Contact</a>
+  </nav>
+
+  <section id="about" class="active">
+    <h2>About Me</h2>
+    <img src="harini.jpg" alt="Harini Photo" class="profile" />
+    <p>Hello! I'm Harini, a Computer Science graduate passionate about Artificial Intelligence, Web Development, and solving real-world problems with code.</p>
+    <a href="https://drive.google.com/file/d/1LIKko3Z-emu_YMgwo5MQ46WpyJOlg_zK/view?usp=drivesdk" class="resume-button" target="_blank" rel="noopener">
+      Download My Resume
+    </a>
+  </section>
+
+  <section id="education">
+    <h2>Education</h2>
+    <div class="education">
+      <div class="card">
+        <h3>B.Tech in Computer Science (AI & ML)</h3>
+        <p>Madanapalle Institute of Technology and Science, 2021 - 2025<br>CGPA: 9.12</p>
+      </div>
+      <div class="card">
+        <h3>Intermediate</h3>
+        <p>Thakshasila Junior College, 2019 - 2021<br>Marks: 929</p>
+      </div>
+      <div class="card">
+        <h3>10th Standard</h3>
+        <p>A.P. Model School, 2018 - 2019<br>GPA: 9.3</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <h2>Projects Portfolio</h2>
+    <div class="projects">
+      <div class="card">
+        <h3>Parkinson's Detection & Recommendation</h3>
+        <p>ML-based Flask project to detect and recommend Parkinson's disease severity using voice features.</p>
+      </div>
+      <div class="card">
+        <h3>Instagram Annual Report</h3>
+        <p>Python automation to analyze and generate visual reports for Instagram users.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills">
+    <h2>Skills & Technologies</h2>
+    <div class="skills">
+      <div class="card">Python</div>
+      <div class="card">HTML & CSS</div>
+      <div class="card">Flask</div>
+      <div class="card">Machine Learning</div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact Me</h2>
+    <form class="contact-form" onsubmit="event.preventDefault(); alert('Message sent!');">
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <textarea rows="5" placeholder="Your Message" required></textarea>
+      <button type="submit">Send</button>
+    </form>
+    <p>Email: <a href="mailto:harinigangadhar11@gmail.com">harinigangadhar11@gmail.com</a></p>
+    <div class="social-links">
+      <a href="https://github.com/harinigangadhar" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://www.linkedin.com/in/marannagari-harini-41469923b" target="_blank" rel="noopener">LinkedIn</a>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Harini. All rights reserved.</p>
+  </footer>
+
+
+  <script src="script.js"></script>
+
+  <link rel="stylesheet" href="style.css" />
+
+</body>
+</html>
